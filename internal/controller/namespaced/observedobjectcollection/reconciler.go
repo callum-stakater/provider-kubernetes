@@ -291,6 +291,7 @@ func observedObjectPatch(name string, matchedObject unstructured.Unstructured, c
 				Manifest: runtime.RawExtension{
 					Raw: []byte(manifest),
 				},
+				DeletionPropagationPolicy: metav1.DeletePropagationBackground,
 			},
 		},
 	}
